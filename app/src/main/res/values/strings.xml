@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jarvis</string>
+    <string name="jarvis_subtitle">Autonomous Voice Intelligence</string>
+    <string name="mic_permission_rationale">Jarvis needs microphone access to listen for hands-free voice commands and deliver real-time spoken responses.</string>
+    <string name="mic_permission_enable">Enable Microphone</string>
+    <string name="mic_permission_denied">Microphone permission is disabled. You can still type commands below or enable mic access in Settings.</string>
+    <string name="open_app_settings">Open Settings</string>
+    <string name="hands_free_label">Hands-Free</string>
+    <string name="wake_word_label">Wake Word ("Jarvis")</string>
+    <string name="auto_speak_label">Voice Reply</string>
+    <string name="tap_to_speak">Tap Reactor to Speak</string>
+    <string name="listening_now">Listening…</string>
+    <string name="processing_nlp">Processing Command…</string>
+    <string name="speaking_reply">Speaking…</string>
+    <string name="standby_ready">System Ready</string>
+    <string name="command_hint">Speak hands-free or type a command…</string>
+    <string name="send_command">Send command</string>
+    <string name="voice_settings_title">Voice &amp; Hands-Free Matrix</string>
+    <string name="speech_rate_label">Voice Cadence</string>
+    <string name="clear_feed">Clear Log</string>
+</resources>

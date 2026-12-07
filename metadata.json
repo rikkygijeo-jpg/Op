@@ -1,0 +1,6 @@
+{
+  "name": "Jarvis",
+  "description": "Hands-free AI voice command assistant that executes device tasks and delivers real-time updates through natural language.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
